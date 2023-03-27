@@ -63,13 +63,11 @@
             cache = [0] * n
         
             # base case 초기화
-        		''' 코드 블록 '''
             cache[0] = 1
             cache[1] = 1
         
             # bottom-up approach
             for i in range(2, n + 1):
-        				''' 코드 블록 '''
                 cache[i] = cache[i-1] + cache[i-2]
         
             return cache[n]
